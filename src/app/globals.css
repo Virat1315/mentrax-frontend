@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+:root {
+  /* Core palette — graphite base, paper accent, signal amber, wire green */
+  --ink: #0B0D10;
+  --ink-soft: #11141A;
+  --ink-raised: #161A21;
+  --line: #232830;
+  --line-soft: #1B1F26;
+  --paper: #F3F1EC;
+  --paper-dim: #C9C6BD;
+  --amber: #FF8A3D;
+  --amber-dim: #B85F22;
+  --wire: #3DDC97;
+  --wire-dim: #1F7A56;
+  --slate: #7B8794;
+  --slate-soft: #4B5563;
+  --danger: #FF5C5C;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-raised: var(--ink-raised);
+  --color-line: var(--line);
+  --color-paper: var(--paper);
+  --color-paper-dim: var(--paper-dim);
+  --color-amber: var(--amber);
+  --color-amber-dim: var(--amber-dim);
+  --color-wire: var(--wire);
+  --color-wire-dim: var(--wire-dim);
+  --color-slate: var(--slate);
+  --color-slate-soft: var(--slate-soft);
+  --color-danger: var(--danger);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+  --font-body: var(--font-body);
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-feature-settings: "ss01" on, "ss02" on;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--slate-soft);
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Grain / noise texture overlay */
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48ZmlsdGVyIGlkPSduJz48ZmVUdXJidWxlbmNlIHR5cGU9J2ZyYWN0YWxOb2lzZScgYmFzZUZyZXF1ZW5jeT0nMC44JyBudW1PY3RhdmVzPScyJyBzdGl0Y2hUaWxlcz0nc3RpdGNoJy8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsdGVyPSd1cmwoI24pJy8+PC9zdmc+");
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Dotted technical grid background */
+.grid-bg {
+  background-image: radial-gradient(circle, rgba(243, 241, 236, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.glow-amber {
+  box-shadow: 0 0 0 1px rgba(255, 138, 61, 0.4), 0 0 40px -10px rgba(255, 138, 61, 0.5);
+}
+
+.text-gradient-amber {
+  background: linear-gradient(135deg, #FFB37A 0%, #FF8A3D 55%, #B85F22 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.3; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+
+@keyframes flow {
+  0% { stroke-dashoffset: 24; }
+  100% { stroke-dashoffset: 0; }
+}
+.flow-line {
+  stroke-dasharray: 6 6;
+  animation: flow 1s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+.blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+.wave-bar {
+  animation: wave 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes float-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal {
+  animation: float-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/*
+ * Turbopack's production CSS minifier (LightningCSS) was found to drop the
+ * bare (non-opacity) variant of a Tailwind color utility whenever an
+ * opacity-suffixed sibling (e.g. bg-amber/70) of the same utility+color also
+ * exists in the build. These hand-authored rules are not Tailwind-generated,
+ * so they survive that pass and act as a guaranteed fallback. Keep this list
+ * in sync with any bare color utility added to the components below.
+ */
+.bg-amber { background-color: var(--amber); }
+.bg-wire { background-color: var(--wire); }
+.bg-ink { background-color: var(--ink); }
+.bg-slate { background-color: var(--slate); }
+.text-amber { color: var(--amber); }
+.text-wire { color: var(--wire); }
+.text-danger { color: var(--danger); }
+.text-ink { color: var(--ink); }
+.text-paper { color: var(--paper); }
+.text-slate { color: var(--slate); }

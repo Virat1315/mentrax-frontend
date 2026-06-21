@@ -1,0 +1,50 @@
+﻿C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\app\layout.tsx:29: "Mentrax AI turns any textbook chapter into a narrated Manim animation, and runs voice-native mock interviews. Built by Virat — FastAPI, Celery, Redis streams, Gemini, Manim.",
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\app\layout.tsx:34: "An AI teaching engine that converts chapters into animated, narrated lectures, plus a voice-native AI mock interviewer.",
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\app\page.tsx:5: import MockInterview from "@/components/MockInterview";
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\app\page.tsx:18: <MockInterview />
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\CourseTab.tsx:167: <code>NEXT_PUBLIC_API_URL</code> in your Vercel project.
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\CourseTab.tsx:189: POST /create_course
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\CourseTab.tsx:190: POST /upload_book
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\CourseTab.tsx:191: POST /start_teaching`}
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\DoubtTab.tsx:4: import { askDoubt, ApiError } from "@/lib/api";
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\DoubtTab.tsx:14: export default function ConsoleDoubtTab() {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\DoubtTab.tsx:42: const res = await askDoubt({ question, context, chapter, book });
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\DoubtTab.tsx:45: setError(e instanceof ApiError ? e.message : "Could not reach the doubt endpoint.");
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\DoubtTab.tsx:92: Calls <span className="text-wire/80">POST /doubt</span> with chapter
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\console\DoubtTab.tsx:141: placeholder="Ask a doubt about this chapter…"
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:6: createMock,
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:7: startMock,
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:8: mockTurn,
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:9: fetchMockResults,
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:124: const res = await createMock({
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:133: const start = await startMock(sid);
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:231: const res = await mockTurn(sessionId, text);
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\interview\InterviewRoom.tsx:264: const res = await fetchMockResults(sessionId);
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\Footer.tsx:16: An AI teaching engine and voice-native mock interviewer, designed
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\Footer.tsx:26: href="https://linkedin.com/in/Virat"
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\Footer.tsx:31: linkedin.com/in/Virat
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\LiveConsole.tsx:10: import ConsoleDoubtTab from "./console/DoubtTab";
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\LiveConsole.tsx:15: { id: "doubt", label: "Doubt solver" },
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\LiveConsole.tsx:40: <code className="font-mono text-wire/80">NEXT_PUBLIC_API_URL</code>{" "}
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\LiveConsole.tsx:109: {tab === "doubt" && <ConsoleDoubtTab />}
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\MockInterview.tsx:17: export default function MockInterview() {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\MockInterview.tsx:32: Mentrax runs full mock interviews over voice: it speaks with
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\MockInterview.tsx:81: mock interview room
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\PipelineDetail.tsx:10: tag: "POST /upload_book",
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\components\PipelineDetail.tsx:58: Nothing here is a mock. Every stage below maps to a real module
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:2: // Configure NEXT_PUBLIC_API_URL in your Vercel project (or .env.local) once
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:7: process.env.NEXT_PUBLIC_API_URL?.replace(/\/$/, "") || "";
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:20: "No backend connected yet. Set NEXT_PUBLIC_API_URL to your deployed Mentrax API."
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:56: const res = await fetch(`${API_URL}/create_course`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:81: const res = await fetch(`${API_URL}/upload_book`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:101: const res = await fetch(`${API_URL}/start_teaching`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:109: export async function askDoubt(payload: {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:116: const res = await fetch(`${API_URL}/doubt`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:124: export async function createMock(payload: {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:138: const res = await fetch(`${API_URL}/create_mock`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:145: export async function startMock(sessionId: string) {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:147: const res = await fetch(`${API_URL}/start_mock`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:155: export async function mockTurn(sessionId: string, userText: string) {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:157: const res = await fetch(`${API_URL}/mock`, {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:165: export async function fetchMockResults(sessionId: string) {
+C:\Users\virat\OneDrive\Desktop\mentrax-frontend\src\lib\api.ts:169: const res = await fetch(`${API_URL}/fetch_results`, {
